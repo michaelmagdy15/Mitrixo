@@ -1,0 +1,8 @@
+name = "mitrixo-site"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "out"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mitrixo-site-db"
+database_id = "4a0107e6-4f2f-49cb-a31e-137c7b4e73aa"
