@@ -38,7 +38,7 @@ export default function BrandDNA() {
             <blockquote>
               “As developers, we operate as magicians in the matrix: any problem that comes across, we solve.”
             </blockquote>
-            <cite>Michael Mitry, founder</cite>
+            <cite>Michael Magdy Mitry, founder</cite>
           </div>
         </div>
 

@@ -3,6 +3,7 @@
 import React, { useRef, useState } from "react";
 import Portfolio from "@/components/Portfolio";
 import BrandDNA from "@/components/BrandDNA";
+import FounderProfile from "@/components/FounderProfile";
 
 export default function HomeClient() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -79,6 +80,9 @@ export default function HomeClient() {
             <a href="#brand-dna" className="nav-link">
               Origin
             </a>
+            <a href="#founder" className="nav-link">
+              Founder
+            </a>
             <a
               href="https://videocall.mitrixo.com"
               target="_blank"
@@ -128,6 +132,11 @@ export default function HomeClient() {
                 <li>
                   <a href="#brand-dna" className="mobile-drawer__link" onClick={() => setMenuOpen(false)}>
                     Origin
+                  </a>
+                </li>
+                <li>
+                  <a href="#founder" className="mobile-drawer__link" onClick={() => setMenuOpen(false)}>
+                    Founder
                   </a>
                 </li>
                 <li>
@@ -218,7 +227,9 @@ export default function HomeClient() {
               </div>
 
               <div className="panel-cell panel-cell--recessed ledger-hero__foot">
-                <span className="text-sm text-accent">Michael Mitry</span>
+                <a href="#founder" className="inline-link text-accent">
+                  Michael Mitry
+                </a>
                 <a href="mailto:hello@mitrixo.com" className="measured inline-link">
                   hello@mitrixo.com
                 </a>
@@ -289,7 +300,9 @@ export default function HomeClient() {
 
         <BrandDNA />
 
-        <section id="inquire" className="section-block">
+        <FounderProfile />
+
+        <section id="inquire" className="section-block section-block--ruled">
           <div className="container inquire-grid">
             <div className="dna-copy">
               <h2>Work with MITRIXO</h2>
@@ -388,6 +401,14 @@ export default function HomeClient() {
               className="nav-link"
             >
               Workout Platform
+            </a>
+            <a
+              href="https://mi5a.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="nav-link"
+            >
+              mi5a.com
             </a>
             <a href="mailto:hello@mitrixo.com" className="nav-link">
               hello@mitrixo.com
