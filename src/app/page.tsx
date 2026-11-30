@@ -2,11 +2,13 @@ import React from "react";
 import HomeClient from "@/components/HomeClient";
 
 export const metadata = {
-  title: "MITRIXO — Enterprise Software House & SaaS Product Studio",
-  description: "We engineer high-fidelity digital infrastructure, proprietary SaaS products, and custom CMS systems for the next generation. Incorporating Mitry Visuals creative studio.",
+  title: "MITRIXO: Enterprise Software House and SaaS Product Studio",
+  description:
+    "MITRIXO engineers custom SaaS platforms, IoT middleware, desktop utilities, and interactive visual products. Incorporating Mitry Visuals creative studio.",
   openGraph: {
-    title: "MITRIXO — Enterprise Software House & SaaS Product Studio",
-    description: "We engineer high-fidelity digital infrastructure for the next generation.",
+    title: "MITRIXO: Enterprise Software House and SaaS Product Studio",
+    description:
+      "MITRIXO engineers custom SaaS platforms, IoT middleware, desktop utilities, and interactive visual products.",
     url: "https://mitrixo.com",
     siteName: "MITRIXO",
     locale: "en_US",
@@ -17,4 +19,3 @@ export const metadata = {
 export default function Home() {
   return <HomeClient />;
 }
-
