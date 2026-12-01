@@ -43,8 +43,8 @@
 | **KaabaPass** | [kaabapass-com.vercel.app](https://kaabapass-com.vercel.app) | Vercel, React, TypeScript, Stripe, ICAO MRZ Scanner | `michaelmagdy15/Kaabapass.com` · `C:\Users\Mi5a\Desktop\Hermes Agent\Kaabapass.com` | Live |
 | **FAA Knowledge & C172R Quiz** | [c172r-quiz.pages.dev](https://c172r-quiz.pages.dev) | Cloudflare Pages (`c172r-quiz`), React, Firestore | `michaelmagdy15/FAA-TEST-GUIDE-QUESTION-BANK` | Live |
 | **Mitry Visuals Portfolio** | [mi5a.com](https://mi5a.com) | GitHub Pages, React 19, Vite 6, Formspree, JSON CMS | `michaelmagdy15/Mi5aWebsite2027` · `C:\Users\Mi5a\Desktop\Hermes Agent\Mi5aWebsite2027` | Live (`200 OK`) |
-| **MITRIXO Workouts** | [mitrixo-workouts.pages.dev](https://mitrixo-workouts.pages.dev) *(custom domain [workout.mitrixo.com](https://workout.mitrixo.com) pending CNAME)* | Cloudflare Pages (`mitrixo-workouts`), Pages Functions, Cloudflare D1, MCP, Clerk Auth | `michaelmagdy15/MitrixoWorkouts` · `C:\Users\Mi5a\Desktop\Hermes Agent\MitrixoWorkouts` | Live (`200 OK` on Cloudflare Pages) |
-| **GAMÉN World** | [gamen-world.pages.dev](https://gamen-world.pages.dev) *(custom domain [gamen.world](https://gamen.world) pending Spaceship DNS)* | Cloudflare Pages (`gamen-world`), React 19, Three.js, React Three Fiber, Firebase | `michaelmagdy15/GamenEG-Brand` · `C:\Users\Mi5a\GamenEG-Brand` | Live (`200 OK` on Cloudflare Pages) |
+| **MITRIXO Workouts** | [workout.mitrixo.com](https://workout.mitrixo.com) | Cloudflare Pages (`mitrixo-workouts`), Pages Functions, Cloudflare D1, MCP, Clerk Auth | `michaelmagdy15/MitrixoWorkouts` · `C:\Users\Mi5a\Desktop\Hermes Agent\MitrixoWorkouts` | Live (`200 OK` on Cloudflare Pages) |
+| **GAMÉN World** | [www.gamen.world](https://www.gamen.world) *(apex [gamen.world](https://gamen.world) in NS propagation)* | Cloudflare Pages (`gamen-world`), Free DNS, React 19, Three.js, React Three Fiber, Firebase | `michaelmagdy15/GamenEG-Brand` · `C:\Users\Mi5a\GamenEG-Brand` | Live (`200 OK` on `www.gamen.world` & `gamen-world.pages.dev`) |
 | **AI Mission Control** | LAN (`192.168.100.26` / `192.168.137.214`) + Cloud Run (`mission-control-api`) | RTX 4080 Desktop + RTX 3070 Laptop, Ollama CUDA, LiteLLM, FastAPI, Open WebUI, ComfyUI, n8n, Telegram | `C:\Users\Mi5a\Desktop\AI-Home-Lab` & `C:\Users\Mi5a\Documents\Downloads\Home Ai Lab` | Active (LAN + Cloud) |
 
 ---
@@ -112,7 +112,7 @@
   - Push notifications via Capacitor Firebase Cloud Messaging
 
 #### 6. MITRIXO Workouts
-- **URL:** [https://mitrixo-workouts.pages.dev](https://mitrixo-workouts.pages.dev) *(custom domain [https://workout.mitrixo.com](https://workout.mitrixo.com) attached on Cloudflare Pages, pending DNS CNAME)*
+- **URL:** [https://workout.mitrixo.com](https://workout.mitrixo.com) (also [https://mitrixo-workouts.pages.dev](https://mitrixo-workouts.pages.dev))
 - **Repo:** `michaelmagdy15/MitrixoWorkouts` (`C:\Users\Mi5a\Desktop\Hermes Agent\MitrixoWorkouts`)
 - **Category:** SaaS & CRMs
 - **Summary:** Full-stack fitness and nutrition coaching web platform migrated to Cloudflare Pages, Pages Functions, and Cloudflare D1 (`mitrixo-workouts-db`), featuring an integrated Model Context Protocol (MCP) endpoint, 20 structured workout programs, 16 nutrition plans, and trainer client assignments.
@@ -358,7 +358,7 @@
   - Direct client consultation and studio contact routing
 
 #### 26. GAMÉN World
-- **URL:** [https://gamen-world.pages.dev](https://gamen-world.pages.dev) *(custom domain [https://gamen.world](https://gamen.world) attached on Cloudflare Pages, pending Spaceship ALIAS/CNAME DNS cutover)*
+- **URL:** [https://www.gamen.world](https://www.gamen.world) *(Cloudflare Pages custom domain live `200 OK`; apex [https://gamen.world](https://gamen.world) waiting on registrar NS propagation to Cloudflare)*
 - **Repo:** `michaelmagdy15/GamenEG-Brand` (`C:\Users\Mi5a\GamenEG-Brand`)
 - **Category:** Design & Visuals
 - **Summary:** Interactive 3D brand storefront for GAMÉN handcrafted wooden bowties and luxury accessories deployed on Cloudflare Pages (`gamen-world`), featuring real-time React Three Fiber model inspection, synthesized Web Audio accents, and tactile scroll choreography.

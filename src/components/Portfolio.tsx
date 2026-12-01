@@ -151,7 +151,7 @@ const projectsData: Project[] = [
       "Trainer admin console for client program assignment",
       "Automated PDF workout and meal regimen builder",
     ],
-    externalUrl: "https://mitrixo-workouts.pages.dev",
+    externalUrl: "https://workout.mitrixo.com",
   },
   {
     id: "alpha-calisthenics",
@@ -438,14 +438,14 @@ const projectsData: Project[] = [
     description:
       "Interactive 3D customization storefront for GAMÉN handcrafted wooden bowties and luxury accessories.",
     scope:
-      "Brand experience and e-commerce storefront on Cloudflare Pages (`gamen-world.pages.dev` / `gamen.world`) using real-time Three.js 3D previews, scroll-linked unboxing sequences, and Web Audio sound synthesis.",
+      "Brand experience and e-commerce storefront on Cloudflare Pages (`www.gamen.world` / `gamen.world`) using real-time Three.js 3D previews, scroll-linked unboxing sequences, and Web Audio sound synthesis.",
     capabilities: [
       "Interactive React Three Fiber 3D accessory customizer",
       "Scroll-linked layered unboxing choreography",
       "Synthesized Web Audio ambient tactile feedback",
       "Collection namespaces backed by Firebase",
     ],
-    externalUrl: "https://gamen-world.pages.dev",
+    externalUrl: "https://www.gamen.world",
   },
   {
     id: "maba3rafsh",
