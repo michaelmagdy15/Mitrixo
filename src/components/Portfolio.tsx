@@ -140,18 +140,18 @@ const projectsData: Project[] = [
     id: "mitrixo-workouts",
     name: "MITRIXO Workouts",
     category: "SaaS & CRMs",
-    stack: ["Next.js", "Model Context Protocol", "Clerk Auth", "OpenAI API", "Upstash Redis"],
+    stack: ["Next.js", "Cloudflare Pages", "Pages Functions", "Cloudflare D1", "MCP", "Clerk Auth"],
     description:
-      "Fitness and nutrition platform with 20 programs, 16 meal plans, trainer dashboards, and an MCP server.",
+      "Fitness and nutrition platform with 20 programs, 16 meal plans, trainer dashboards, and a D1-backed MCP server.",
     scope:
-      "Full-stack training platform bridging a Next.js client with SSE/HTTP Model Context Protocol tools, AI coaching, trainer client assignments, and PDF exports.",
+      "Full-stack training platform hosted on Cloudflare Pages and D1 with Streamable HTTP Model Context Protocol tools, AI coaching, trainer client assignments, and PDF exports.",
     capabilities: [
       "20 structured workout programs and 16 nutrition plans",
-      "Natural-language activity logging via MCP tools",
+      "Natural-language activity logging via Cloudflare D1 MCP tools",
       "Trainer admin console for client program assignment",
       "Automated PDF workout and meal regimen builder",
     ],
-    externalUrl: "https://workout.mitrixo.com",
+    externalUrl: "https://mitrixo-workouts.pages.dev",
   },
   {
     id: "alpha-calisthenics",
@@ -434,17 +434,18 @@ const projectsData: Project[] = [
     id: "gamen-world",
     name: "GAMÉN World",
     category: "Design & Visuals",
-    stack: ["React", "TypeScript", "Three.js", "React Three Fiber", "Web Audio API", "Firebase"],
+    stack: ["React", "TypeScript", "Three.js", "React Three Fiber", "Firebase", "Cloudflare Pages"],
     description:
       "Interactive 3D customization storefront for GAMÉN handcrafted wooden bowties and luxury accessories.",
     scope:
-      "Brand experience and e-commerce storefront (`gamen.world`) using real-time Three.js 3D previews, scroll-linked unboxing sequences, and Web Audio sound synthesis.",
+      "Brand experience and e-commerce storefront on Cloudflare Pages (`gamen-world.pages.dev` / `gamen.world`) using real-time Three.js 3D previews, scroll-linked unboxing sequences, and Web Audio sound synthesis.",
     capabilities: [
       "Interactive React Three Fiber 3D accessory customizer",
       "Scroll-linked layered unboxing choreography",
       "Synthesized Web Audio ambient tactile feedback",
       "Collection namespaces backed by Firebase",
     ],
+    externalUrl: "https://gamen-world.pages.dev",
   },
   {
     id: "maba3rafsh",
