@@ -7,9 +7,9 @@ interface Project {
   name: string;
   category:
     | "SaaS & CRMs"
-    | "IoT & Hardware"
-    | "Systems & Utilities"
     | "Aviation & EdTech"
+    | "AI & Systems"
+    | "IoT & Hardware"
     | "Design & Visuals";
   stack: string[];
   description: string;
@@ -20,78 +20,186 @@ interface Project {
 
 const projectsData: Project[] = [
   {
+    id: "inzan-athletics",
+    name: "INZAN Athletics Website and Platform",
+    category: "SaaS & CRMs",
+    stack: ["React", "TypeScript", "Tailwind CSS v4", "Firebase", "Stripe", "Cloudflare Pages"],
+    description:
+      "Official website and athlete ecosystem for INZAN Athletics High Performance Training Centre in Egypt.",
+    scope:
+      "Commercial performance centre web flagship paired with member, coach, nutritionist, and admin portals featuring Stripe billing and recovery tools.",
+    capabilities: [
+      "Commercial web presence deployed on Cloudflare Pages",
+      "Role-specific member, coach, and nutritionist portals",
+      "Wearable recovery coaching and consultation scheduling",
+      "Real-time Kitchen Display System (KDS)",
+    ],
+    externalUrl: "https://inzanathletics.com",
+  },
+  {
+    id: "mitrixo-gym-crm",
+    name: "MITRIXO Gym CRM (Strike Boxing and INZAN)",
+    category: "SaaS & CRMs",
+    stack: ["React 19", "TypeScript", "Firebase", "Express", "Cloudflare Pages"],
+    description:
+      "Multi-tenant club CRM powering Strike Boxing Club and INZAN Athletics with billing and QR access.",
+    scope:
+      "Branch operations platform managing leads, sales rep commissions, memberships, attendance QR scans, contracts, and shift reconciliation across clubs.",
+    capabilities: [
+      "Lead pipeline and multi-agent commission attribution",
+      "Sequential Member ID counters and Instapay verification",
+      "Automated contract PDF exports and audit logging",
+      "Multi-branch super-admin role permissions",
+    ],
+    externalUrl: "https://inzanathletics.mitrixo.com",
+  },
+  {
+    id: "inzan-ops-system",
+    name: "INZAN OPS Management OS",
+    category: "SaaS & CRMs",
+    stack: ["React", "TypeScript", "Cloudflare Pages", "Cloudflare D1"],
+    description:
+      "Internal staff operations workspace architected for INZAN Athletics on serverless edge infrastructure.",
+    scope:
+      "Dedicated operational management system alongside the live gym CRM and mobile app for coordinating daily floor tasks, checklists, and staff handoffs.",
+    capabilities: [
+      "Multi-role workspace for Admin, Manager, Coach, and Front Desk",
+      "Daily operational SOP checklists and shift handoff logs",
+      "Shared data alignment with live INZAN CRM collections",
+      "Serverless persistence on Cloudflare D1",
+    ],
+  },
+  {
+    id: "mitrixo-videocall",
+    name: "MITRIXO VideoCall",
+    category: "SaaS & CRMs",
+    stack: ["Cloudflare Workers", "Durable Objects", "WebRTC", "HTML5"],
+    description:
+      "Private peer-to-peer WebRTC conferencing and Watch Party rooms running on Cloudflare edge workers.",
+    scope:
+      "Zero-signup P2P video meeting platform supporting up to 10 encrypted peers with synchronized video watching, shared whiteboard, and screen annotation.",
+    capabilities: [
+      "Encrypted SRTP and DTLS peer mesh video up to 10 participants",
+      "Synchronized YouTube and local media Watch Party playback",
+      "Live screen drawing, whiteboard, and P2P file transfer",
+      "SQLite Durable Objects signaling on Cloudflare edge",
+    ],
+    externalUrl: "https://videocall.mitrixo.com",
+  },
+  {
+    id: "mitrixo-quotes",
+    name: "MITRIXO Quotation Studio",
+    category: "SaaS & CRMs",
+    stack: ["Cloudflare Pages", "Pages Functions", "Cloudflare D1", "WebCrypto"],
+    description:
+      "Cloud commercial quotation platform with HMAC admin login, templates, and shareable client links.",
+    scope:
+      "Edge-hosted proposal manager on Cloudflare Pages and D1 enabling instant itemized software quotes, custom recurring payment terms, and live status tracking.",
+    capabilities: [
+      "WebCrypto HMAC-SHA256 HttpOnly cookie admin session",
+      "Shareable token-gated client quotation views and PDF printouts",
+      "Custom reusable package templates and billing schedules",
+      "Live status workflow across draft, sent, and accepted states",
+    ],
+    externalUrl: "https://quotes.mitrixo.com",
+  },
+  {
+    id: "mitrixo-echo",
+    name: "MITRIXO Echo",
+    category: "SaaS & CRMs",
+    stack: ["React 19", "TypeScript", "Supabase", "C# Companion", "Zoho Mail API"],
+    description:
+      "Engineering milestone, timesheet, and financial tracker deployed for consultancies across Cairo and Abu Dhabi.",
+    scope:
+      "Consultancy management platform combining Supabase realtime milestones, RLS client portals, automated invoicing, and a Windows C# active-window time tracker.",
+    capabilities: [
+      "Multi-branch milestone tracking across Abu Dhabi and Cairo",
+      "Supabase Realtime sync with Row Level Security client portals",
+      "Windows C# companion daemon logging active work hours",
+      "Automated Excel/PDF reporting and Zoho Mail alerts",
+    ],
+  },
+  {
+    id: "vbt-portal",
+    name: "VBT Sports Team and Church Portal",
+    category: "SaaS & CRMs",
+    stack: ["React", "Vite", "Capacitor", "Firebase FCM", "Cloudflare Pages"],
+    description:
+      "Mobile portal for Value Blessings Team church services, youth sports camps, and QR door check-ins.",
+    scope:
+      "Church service and sports camp web/mobile platform handling Friday RSVPs, servant station signups, door QR attendance, and push notifications.",
+    capabilities: [
+      "Friday service RSVP and serving station claims",
+      "Instant door QR code scanner and check-in roster",
+      "Youth sports camp teams, schedules, and match updates",
+      "Push messaging via Capacitor FCM",
+    ],
+    externalUrl: "https://vbt.mitrixo.com",
+  },
+  {
+    id: "mitrixo-workouts",
+    name: "MITRIXO Workouts",
+    category: "SaaS & CRMs",
+    stack: ["Next.js", "Model Context Protocol", "Clerk Auth", "OpenAI API", "Upstash Redis"],
+    description:
+      "Fitness and nutrition platform with 20 programs, 16 meal plans, trainer dashboards, and an MCP server.",
+    scope:
+      "Full-stack training platform bridging a Next.js client with SSE/HTTP Model Context Protocol tools, AI coaching, trainer client assignments, and PDF exports.",
+    capabilities: [
+      "20 structured workout programs and 16 nutrition plans",
+      "Natural-language activity logging via MCP tools",
+      "Trainer admin console for client program assignment",
+      "Automated PDF workout and meal regimen builder",
+    ],
+    externalUrl: "https://workout.mitrixo.com",
+  },
+  {
     id: "alpha-calisthenics",
     name: "Alpha Calisthenics Platform",
     category: "SaaS & CRMs",
-    stack: ["React", "Firebase Auth", "Google Drive API", "Paymob API"],
-    description: "Custom calisthenics coaching website and athlete onboarding manager.",
+    stack: ["React 19", "Node.js", "Express", "Firebase", "Google Drive API", "Paymob API"],
+    description:
+      "Bilingual calisthenics coaching website and athlete dashboard with Paymob checkout and Drive video uploads.",
     scope:
-      "Coaching subscriptions portal with multi-step biometrics onboarding, video uploads directly to specific Google Drive directories, and Paymob payment gateway integration.",
+      "Coaching subscriptions platform with English and Arabic views, three-step biometric onboarding, automated Google Drive form-check folders, and coach controls.",
     capabilities: [
-      "English and Arabic localization",
-      "Firebase Google Auth",
-      "Coach mission dashboard",
-      "Paymob webhook verification",
+      "English and Arabic bilingual coaching interface",
+      "Biometric onboarding and 500MB form-check uploads to Drive",
+      "Paymob card integration with HMAC webhook validation",
+      "Coach mission console for assigning programs and links",
     ],
   },
   {
-    id: "atplvector",
-    name: "EASA Flight Theory Engine",
-    category: "Aviation & EdTech",
-    stack: ["TypeScript", "React", "TailwindCSS", "Gemini 2.5 Flash API"],
-    description: "Interactive aviation theory preparation platform for EASA pilots.",
-    scope:
-      "Flight preparation study platform with progress trackers, weather METAR/TAF JSON decoders, and conversational ATC voice roleplays.",
-    capabilities: [
-      "ATC roleplay voice simulator",
-      "Progress mastery tracker",
-      "Aerofoil geometry force visualizer",
-      "METAR and TAF decoder engine",
-    ],
-  },
-  {
-    id: "autodesk-fixer",
-    name: "Autodesk Registry and License Scrubber",
-    category: "Systems & Utilities",
-    stack: ["C#", "WPF", "PowerShell"],
-    description: "Graphical system utility for purging Autodesk licensing remnants.",
-    scope:
-      "Graphical cleaner application to silence lingering background services and scrub Autodesk keys from the Windows registry.",
-    capabilities: [
-      "UAC administrative auto-elevation",
-      "Registry key sanitization",
-      "ODIS silent uninstall sweeps",
-      "Active process termination",
-    ],
-  },
-  {
-    id: "coptic-pascha",
-    name: "Trilingual Liturgical Reader",
-    category: "Design & Visuals",
-    stack: ["React", "TailwindCSS", "Bible-API"],
-    description: "Trilingual digital companion for Holy Week liturgical rites.",
-    scope:
-      "Liturgical reading application displaying synchronized parallel columns in English, Coptic, and Arabic Amiri fonts.",
-    capabilities: [
-      "Trilingual layout alignment",
-      "Deacon hymn markers",
-      "Dynamic font scaling controls",
-      "External Bible search integration",
-    ],
-  },
-  {
-    id: "dec-tracker",
-    name: "DEC Milestone and Activity Tracker",
+    id: "kaabapass",
+    name: "KaabaPass",
     category: "SaaS & CRMs",
-    stack: ["React 19", "Supabase", "C# Background Service", "Zoho Mail API"],
-    description: "Milestone tracker and active monitoring dashboard for Dar Al Khalij Engineering.",
+    stack: ["React", "TypeScript", "Stripe", "ICAO Passport MRZ Parser"],
+    description:
+      "Automated Umrah booking platform for US travelers with browser passport scanning and installments.",
     scope:
-      "Operational tracker tracing active milestones, integrated with a C# desktop time tracker logging window context switches.",
+      "Self-serve Umrah travel portal combining client-side ICAO passport MRZ extraction, visa eligibility checks, package builders, and Stripe/Affirm payments.",
     capabilities: [
-      "Supabase Realtime WebSockets",
-      "Zoho business email sync",
-      "Automated invoice creator",
-      "C# idle time and title tracker",
+      "Client-side passport photo MRZ scanner",
+      "Stripe, Affirm, and Klarna checkout gateways",
+      "Interactive package, flight, and hotel SmartBuilder",
+      "Automated visa eligibility validation rules",
+    ],
+    externalUrl: "https://kaabapass-com.vercel.app",
+  },
+  {
+    id: "matchmaking-crm",
+    name: "PureMatch Broker CRM and Client Portal",
+    category: "SaaS & CRMs",
+    stack: ["React", "Deno", "Resend", "LocalStorage"],
+    description:
+      "Matchmaking coordinator CRM and anonymous candidate portal with three-stage privacy gates.",
+    scope:
+      "Privacy-first matchmaking broker dashboard pairing internal client matching workflows with anonymous candidate portals that unlock details only upon mutual consent.",
+    capabilities: [
+      "Three-stage mutual consent disclosure handshake",
+      "Isolated Deno transactional email dispatcher via Resend",
+      "Post-date chemistry feedback collection workflows",
+      "Automated staff follow-up scheduling",
     ],
   },
   {
@@ -99,282 +207,319 @@ const projectsData: Project[] = [
     name: "EGYGRAFX B2B Procurement Hub",
     category: "SaaS & CRMs",
     stack: ["React", "Vite", "Tailwind CSS v4", "Firebase", "Clerk"],
-    description: "Serverless B2B printing equipment matchmaker platform.",
+    description:
+      "B2B large-format printing machinery configurator and multi-currency ROI procurement hub.",
     scope:
-      "Industrial printing matchmaker dashboard utilizing application sector filters and dynamic cost calculations.",
+      "Industrial printing hardware matchmaker matching printheads, media widths, application sectors, and dynamic investment payback calculators.",
     capabilities: [
-      "Application sector filter matrix",
-      "Width and printhead parameter configurator",
-      "Multi-currency ROI profit modeler",
-      "Structured leads parser",
+      "Application sector and substrate compatibility matrix",
+      "Machine width and industrial printhead configurator",
+      "Multi-currency unit economics and profit modeler",
+      "Structured B2B sales lead parsing",
+    ],
+  },
+  {
+    id: "atplvector",
+    name: "ATPL Vector",
+    category: "Aviation & EdTech",
+    stack: ["TypeScript", "React 19", "Vite", "Clerk", "Firebase", "Gemini 2.5 Flash", "MCP"],
+    description:
+      "EASA ATPL and PPL flight theory preparation suite with 14 subject labs and an AI ATC tutor.",
+    scope:
+      "Interactive aviation ground school combining syllabus mastery tracking, PANS-OPS hold calculators, METAR/TAF JSON decoders, and ICAO ATC radio roleplay.",
+    capabilities: [
+      "Conversational ICAO ATC radio simulator via Gemini 2.5 Flash",
+      "Aerofoil, Altimeter, Hold Entry, and MCDU geometry labs",
+      "Custom EASA regulation search Model Context Protocol server",
+      "Single-device session protection and exam sitting planner",
+    ],
+    externalUrl: "https://atplvector.com",
+  },
+  {
+    id: "mfc-dispatch",
+    name: "MFC Dispatch (Misr Flying College)",
+    category: "Aviation & EdTech",
+    stack: ["React", "TypeScript", "Cloudflare Pages", "Cloudflare D1", "jsPDF", "Electron"],
+    description:
+      "Daily flight sortie schedule, C172R Weight and Balance, and ICAO flight plan suite for Misr Flying College.",
+    scope:
+      "Aviation academy dispatch platform covering the 24-aircraft EAA C172R fleet (`SU-BNT` to `SU-BTS`), bilateral Word/PDF flight releases, and live METAR/TAF monitoring.",
+    capabilities: [
+      "Conflict-checked daily sortie board with read-only viewer mode",
+      "24-aircraft C172R Weight and Balance Figure 6-6/6-7 CG envelope plotter",
+      "Bilingual Egypt NANSC and ICAO Doc 4444 flight plan exporter",
+      "Electron Windows offline build synced with Cloudflare D1",
+    ],
+    externalUrl: "https://mfc-flight-ops.pages.dev",
+  },
+  {
+    id: "aerosphere",
+    name: "AeroSphere Studio",
+    category: "Aviation & EdTech",
+    stack: ["Electron", "TypeScript", "React 19", "SQLite", "WASM"],
+    description:
+      "Desktop co-op, career tracker, and dynamic LOD performance suite for Microsoft Flight Simulator 2024.",
+    scope:
+      "Unified Electron desktop client pairing WASM simulator hooks, shared cockpit coordination, and dynamic Level-of-Detail FPS tuning with cloud profiles.",
+    capabilities: [
+      "Shared cockpit co-op synchronization across pilot clients",
+      "Real-time Dynamic LOD frame-rate stabilizer engine",
+      "Persistent SQLite flight career logbooks and profiles",
+      "Background delta auto-updater and cloud auth",
     ],
   },
   {
     id: "faa-test-guide",
-    name: "FAA Knowledge Examination System",
+    name: "FAA Knowledge and C172R Exam System",
     category: "Aviation & EdTech",
-    stack: ["React", "Firestore", "LocalStorage"],
-    description: "FAA pilot test simulator for the Egyptian Aviation Academy.",
-    scope:
-      "Interactive study engine backing candidate preparations for FAA Knowledge Exams.",
-    capabilities: [
-      "PPL, IR, CPL question selectors",
-      "Firestore auto-sync",
-      "Incorrect answers review queue",
-      "Visual supplement graphic support",
-    ],
-  },
-  {
-    id: "feasibility-study",
-    name: "TAQA Facilities Feasibility Modeler",
-    category: "Design & Visuals",
-    stack: ["Next.js", "Framer Motion", "Python"],
+    stack: ["React", "TypeScript", "Firestore", "Cloudflare Pages"],
     description:
-      "Asset feasibility platform comparing facility renewal versus reconstruction for TAQA distribution.",
+      "FAA PPL, IR, CPL, and C172R emergency procedures exam simulator for aviation cadets.",
     scope:
-      "Interactive platform mapping refurbishment sunk costs versus reconstruction ROI projections.",
+      "Interactive test-prep platform built for the Egyptian Aviation Academy with offline Firestore question banks, missed-item review queues, and figure supplements.",
     capabilities: [
-      "Refurbishment cost models",
-      "Scroll-guided slide presentation decks",
-      "Whisper speech-to-text transcribers",
-      "Civil defense regulations checklists",
+      "PPL, IR, CPL, and C172R limitations question modes",
+      "Firestore question sync with offline review persistence",
+      "Missed-questions remediation queue",
+      "Embedded aviation chart and supplement figure viewer",
     ],
+    externalUrl: "https://c172r-quiz.pages.dev",
   },
   {
-    id: "gameneg-storefront",
-    name: "GAMÉN 3D Customization Storefront",
-    category: "Design & Visuals",
-    stack: ["React", "Three.js", "React Three Fiber", "Firebase"],
-    description: "Interactive storefront showcasing hand-crafted accessories.",
-    scope:
-      "Retail storefront using procedural 3D model customization and interactive layouts.",
-    capabilities: [
-      "3D dynamic model visualizers",
-      "Spring-based box emergence animations",
-      "Horizontal scrolling collection timelines",
-      "Isolated collection namespaces",
-    ],
-  },
-  {
-    id: "gameneg-landing",
-    name: "GAMÉN Brand Experience",
-    category: "Design & Visuals",
-    stack: ["React", "TailwindCSS", "Framer Motion", "Web Audio API"],
-    description: "Interactive brand showcase featuring wooden bowties and custom centerpieces.",
-    scope:
-      "Scroll-linked interactive page featuring 3D tilt customizers and timeline carving stories.",
-    capabilities: [
-      "3D tilt configuration",
-      "Scroll-triggered unboxing transitions",
-      "Synthesized ambient audio effects",
-      "Layered component parallax",
-    ],
-  },
-  {
-    id: "inzan-platform",
-    name: "INZAN Fitness Platform PWA",
-    category: "SaaS & CRMs",
-    stack: ["React 19", "Vite", "Tailwind CSS v4", "Stripe", "Firebase"],
+    id: "vegas-davinci-link-pro",
+    name: "Vegas DaVinci Link Pro",
+    category: "AI & Systems",
+    stack: ["Python", "Model Context Protocol", "VEGAS Pro SDK", "DaVinci Resolve API"],
     description:
-      "Fitness platform with portals for members, coaches, nutritionists, and administrators.",
+      "Bidirectional VEGAS Pro and DaVinci Resolve live bridge, XML sanitizer, and AI action scout.",
     scope:
-      "Fitness ecosystem incorporating recovery calculations and Stripe subscription portals.",
+      "Zero-telemetry offline editorial suite eliminating broken timelines between VEGAS Pro and Resolve via in-app NLE live links, MCP AI control, and motion scouting.",
     capabilities: [
-      "Recovery Coach and wearable data",
-      "Trainer consultation calendar",
-      "IoT temperature and lighting control panels",
-      "Real-time Kitchen Display System (KDS)",
+      "Bidirectional live timeline streaming between VEGAS and Resolve",
+      "Open-source NLE MCP server for Claude Desktop and Cursor",
+      "Hardware-accelerated AI action scout cutting `[AI SELECTS]` tracks",
+      "FCP XML v4/v5 sanitizer fixing Windows paths and framerates",
+    ],
+  },
+  {
+    id: "ai-mission-control",
+    name: "AI Mission Control",
+    category: "AI & Systems",
+    stack: ["Python", "FastAPI", "Ollama CUDA", "LiteLLM", "ComfyUI", "n8n", "Cloud Run"],
+    description:
+      "Multi-device LAN local AI orchestrator linking RTX 4080 desktop and RTX 3070 laptop agents.",
+    scope:
+      "Private distributed AI ecosystem routing reasoning, coding, vision, and ComfyUI image models across dedicated home GPUs with SQLite task queues and Telegram control.",
+    capabilities: [
+      "Ollama CUDA and LiteLLM routing across Desktop and Laptop nodes",
+      "FastAPI orchestrator with durable SQLite WAL task queue",
+      "Integrated Open WebUI, ComfyUI API, and n8n Docker automation",
+      "Telegram bot commands and Cloud Run polling worker agents",
+    ],
+  },
+  {
+    id: "autodesk-cleanup",
+    name: "Autodesk Cleanup",
+    category: "AI & Systems",
+    stack: ["PowerShell", "XAML", "WPF", ".NET Framework", "Windows Registry"],
+    description:
+      "Elevated Windows WPF and PowerShell utility scrubbing stubborn Autodesk installations and registry keys.",
+    scope:
+      "Standalone portable administrator GUI that halts background licensing services, runs silent ODIS uninstalls, clears FLEXnet stores, and unblocks Windows IFEO installer locks.",
+    capabilities: [
+      "Automatic UAC Administrator elevation with live log GUI",
+      "Service and background process termination sweeps",
+      "Deep HKLM/HKCU Registry and IFEO unblocking cleaner",
+      "Compiled standalone portable executable via ps2exe",
+    ],
+  },
+  {
+    id: "roadmappers",
+    name: "Roadmappers",
+    category: "AI & Systems",
+    stack: ["Next.js 16", "React 19", "Turso LibSQL", "Drizzle ORM", "Whop SDK"],
+    description:
+      "Mentor learning roadmap platform built with Next.js 16, Turso LibSQL, and Whop SDK checkout.",
+    scope:
+      "Structured curriculum and skill-roadmap marketplace connecting technical mentors and students with gated Whop OAuth access, step progress checklists, and talent placement views.",
+    capabilities: [
+      "Whop SDK OAuth and automated course checkout gating",
+      "Turso LibSQL edge database with Drizzle ORM schema",
+      "Mentor roadmap builder and student checklist progress",
+      "Verified completion portfolios for technical hiring",
+    ],
+  },
+  {
+    id: "syncwave",
+    name: "SyncWave Audio Streamer",
+    category: "IoT & Hardware",
+    stack: ["C++", "Dear ImGui", "miniaudio", "CMake"],
+    description:
+      "Low-latency C++ Windows desktop utility streaming synchronized loopback audio to multiple devices.",
+    scope:
+      "Native C++ audio engine routing real-time loopback playback simultaneously across wired and Bluetooth endpoints with manual latency compensation and Butterworth filters.",
+    capabilities: [
+      "Simultaneous dual-output Windows audio loopback playback",
+      "Microphone acoustic delay estimation and offset tuning",
+      "Low-pass and high-pass Butterworth DSP filter stages",
+      "Dear ImGui real-time phase and buffer telemetry panel",
     ],
   },
   {
     id: "inzan-locker",
     name: "MQTT Smart Locker Gateway",
     category: "IoT & Hardware",
-    stack: ["HTML", "MQTT", "Cloud Run", "SSH Secure Tunnels"],
-    description: "MQTT smart locker middleware bridge.",
+    stack: ["Node.js", "MQTT", "Docker", "Cloudflare Tunnels", "PKPass"],
+    description:
+      "IoT middleware bridging cellular mobile PWAs securely to local gym MQTT locker hardware relays.",
     scope:
-      "Outbound secure tunnel connection routing mobile client check-outs to physical locker relays.",
+      "Zero-login physical relay controller connecting cellular web clients through outbound tunnels to hardware MQTT brokers with solenoid coil safety timers.",
     capabilities: [
-      "Zero-login credential caching",
-      "Pulsing solenoid coil guards",
-      "Outbound Pinggy and Bore tunnels",
-      "Apple Wallet pkpass generation",
+      "Outbound Cloudflare and SSH tunnel hardware routing",
+      "Auto-pulsing solenoid coil duration protection",
+      "Zero-login cached credentials embedded in Apple Wallet passes",
+      "Real-time relay unlock confirmation logging",
     ],
   },
   {
-    id: "joyful-mendel",
+    id: "saitek-calibration",
     name: "Saitek DirectInput Calibration Deck",
     category: "IoT & Hardware",
-    stack: ["C++", "Windows Multimedia APIs", "Dear ImGui"],
-    description: "Saitek flight yoke and rudder pedal direct calibration utility.",
+    stack: ["C++", "Windows Multimedia APIs", "Dear ImGui", "MSFS SDK"],
+    description:
+      "Low-level Windows hardware calibration and simulator response suite for flight yokes and pedals.",
     scope:
-      "Low-level calibration desktop utility reading DirectInput offsets from connected Saitek flight hardware.",
+      "Native C++ USB DirectInput utility reading raw sensor offsets from Saitek flight hardware with custom deadzone mapping, accompanied by MSFS C# atmospheric mods.",
     capabilities: [
-      "WinMM USB hardware scan hooks",
-      "Interactive yoke and rudder UI dashboard",
-      "Calibration offset overrides",
-      "Mathematical input response curves",
+      "WinMM USB hardware polling and raw axis diagnostics",
+      "Mathematical response sensitivity curve configuration",
+      "Offset calibration overrides for yokes and rudder pedals",
+      "C# simulator environmental enhancement companion utilities",
     ],
   },
   {
-    id: "kaabapass",
-    name: "Umrah Travel Booking Automator",
-    category: "SaaS & CRMs",
-    stack: ["React", "TypeScript", "Stripe", "ICAO Passport MRZ Parser"],
-    description: "Direct Umrah travel booking system for US travelers.",
-    scope:
-      "Umrah bookings portal with client-side passport scanning parser and visa rule eligibility validators.",
-    capabilities: [
-      "Client passport photo scanner",
-      "Affirm and Klarna installments",
-      "Dynamic package configurator",
-      "Visa rule validation engine",
-    ],
-  },
-  {
-    id: "matchmaking-crm",
-    name: "PureMatch Broker CRM and Client Portal",
-    category: "SaaS & CRMs",
-    stack: ["React", "Deno", "Resend", "LocalStorage"],
-    description: "Matchmaker CRM and anonymous candidate portal.",
-    scope:
-      "Privacy-focused matchmaking CRM providing candidate portals with three-stage client data privacy gates.",
-    capabilities: [
-      "Three-stage privacy gate handshake",
-      "Isolated Deno email dispatcher",
-      "Post-date chemistry feedback loops",
-      "Automated staff follow-up check-ins",
-    ],
-  },
-  {
-    id: "mi5a-com",
-    name: "Mitry Visuals Creative Portfolio",
-    category: "Design & Visuals",
-    stack: ["React", "TailwindCSS", "Formspree", "JSON Database"],
-    description: "Interactive visual artist, pilot, and engineer portfolio dashboard.",
-    scope:
-      "Dynamic creative hub demonstrating portfolio galleries and in-app Instagram reel visual players.",
-    capabilities: [
-      "Dynamic catalog runtime load",
-      "Categorized project index",
-      "Embedded Instagram Reel modal",
-      "Custom intro sequence",
-    ],
-  },
-  {
-    id: "mi5a-gh-pages",
-    name: "WebGL Spatial Parallax Engine",
-    category: "Design & Visuals",
-    stack: ["HTML5", "CSS4", "JavaScript", "Framer Motion"],
-    description: "Interactive creative portfolio with scroll parallax spatial grids.",
-    scope:
-      "Personal airspace site featuring cursor-following 3D perspective grids and timeline carousels.",
-    capabilities: [
-      "Canvas particle renderer",
-      "Scroll-linked drag project carousel",
-      "3D pointermove spatial grids",
-      "CSS 3D perspective transforms",
-    ],
-  },
-  {
-    id: "mitrixio-portal",
-    name: "MITRIXO SaaS Studio Gateway",
-    category: "Design & Visuals",
-    stack: ["Next.js 16", "Tailwind CSS 4", "Cloudflare Pages", "D1"],
-    description: "Studio gateway, real-time portfolio index, and Cloudflare D1 intake portal.",
-    scope:
-      "Primary landing gateway for MITRIXO connecting live WebRTC tools, full studio registry, and D1 waitlist capture.",
-    capabilities: [
-      "Static export on Cloudflare Pages",
-      "Edge Functions with D1 database",
-      "Searchable 23-system ledger",
-      "Live production telemetry embeds",
-    ],
-  },
-  {
-    id: "presentation-generator",
-    name: "XML Document Slide Compiler",
-    category: "Systems & Utilities",
-    stack: ["Python", "python-docx", "python-pptx"],
-    description: "Document-to-presentation automation engine.",
-    scope:
-      "Python pipeline analyzing Microsoft Word XML structures and building formatted PowerPoint slide decks.",
-    capabilities: [
-      "In-place XML image map parsing",
-      "Multi-slide batch generation",
-      "Adaptive vertical image placement",
-      "Structured dark slide styling",
-    ],
-  },
-  {
-    id: "save-tarek",
-    name: "Linguistic Humanizer Pipeline",
-    category: "Systems & Utilities",
-    stack: ["Python", "python-docx", "Gemini 3.5 API"],
-    description: "Custom document rephrasing and semantic optimizer pipeline.",
-    scope:
-      "French text rephrasing service using Gemini API structured outputs to refine academic and professional docx documents.",
-    capabilities: [
-      "Microsoft Word file parser",
-      "Syntactic inversion rephrasing model",
-      "Tone cadence configuration",
-      "Document layout preservation",
-    ],
-  },
-  {
-    id: "strike-boxing-crm",
-    name: "Strike Boxing Member Management CRM",
-    category: "SaaS & CRMs",
-    stack: ["React 19", "Vite", "Firebase Firestore"],
-    description: "Custom gym management platform and client pipelines.",
-    scope:
-      "Branch operations CRM tracing lead stages, payments, session balances, and coach schedulers.",
-    capabilities: [
-      "Lead conversion tracking maps",
-      "Sequential Member ID transaction counter",
-      "Instapay 12-digit reference check",
-      "Super-admin role configurations",
-    ],
-  },
-  {
-    id: "syncwave",
-    name: "SyncWave Multi-Device Audio Streamer",
+    id: "chordmini",
+    name: "ChordMini AI Music Analyzer",
     category: "IoT & Hardware",
-    stack: ["C++", "Dear ImGui", "miniaudio"],
-    description: "Windows GUI low-latency multi-device audio player.",
+    stack: ["Next.js", "TypeScript", "React", "Web Audio", "LLM Inference"],
+    description:
+      "Real-time chord recognition, beat tracking, lyrics transcription, and instrument visualizer web app.",
     scope:
-      "C++ desktop application capturing loopback output and streaming to multiple output devices simultaneously with latency corrections.",
+      "Music theory web application extracting beat-synced chord progressions from uploaded audio and YouTube links with live piano roll and guitar fret diagrams.",
     capabilities: [
-      "Dual playback device loopback stream",
-      "Acoustic calibration mic estimations",
-      "Low and high-pass Butterworth filters",
-      "Manual phase-nulling alignments",
+      "Automated beat tracking and chord progression detection",
+      "Interactive piano keyboard and guitar diagram overlays",
+      "Time-synced lyrics transcription pipeline",
+      "Context-aware LLM harmonic structure explanations",
     ],
   },
   {
-    id: "workout-mitrixo",
-    name: "MITRIXO Health Coach MCP Server",
-    category: "SaaS & CRMs",
-    stack: ["Next.js", "Model Context Protocol", "OpenAI API"],
-    description: "AI-powered fitness tracking application.",
+    id: "archiza",
+    name: "ARCHIZA Studio Website",
+    category: "Design & Visuals",
+    stack: ["TypeScript", "React", "Cloudflare Pages", "Custom Motion"],
+    description:
+      "Global flagship site for ARCHIZA architecture, engineering, and turnkey design studio across Cairo, Milano, and Dubai.",
     scope:
-      "Fitness application bridging a Next.js client with an MCP server to log activities in natural language.",
+      "Editorial architecture studio presentation built for founder Mulham Aziza, showcasing residential and commercial works across three international studio offices.",
     capabilities: [
-      "Conversational activity logger",
-      "SSE and HTTP Model Context Protocol tools",
-      "Offline activity logs queue caching",
-      "Python PDF regimen handout builder",
+      "Multi-city studio showcase for Cairo, Milano, and Dubai",
+      "Curated architectural and turnkey interior galleries",
+      "Fast edge static delivery on Cloudflare Pages",
+      "Direct studio consultation and inquiry routing",
     ],
-    externalUrl: "https://workout.mitrixo.com",
+    externalUrl: "https://archiza.co",
+  },
+  {
+    id: "gamen-world",
+    name: "GAMÉN World",
+    category: "Design & Visuals",
+    stack: ["React", "TypeScript", "Three.js", "React Three Fiber", "Web Audio API", "Firebase"],
+    description:
+      "Interactive 3D customization storefront for GAMÉN handcrafted wooden bowties and luxury accessories.",
+    scope:
+      "Brand experience and e-commerce storefront (`gamen.world`) using real-time Three.js 3D previews, scroll-linked unboxing sequences, and Web Audio sound synthesis.",
+    capabilities: [
+      "Interactive React Three Fiber 3D accessory customizer",
+      "Scroll-linked layered unboxing choreography",
+      "Synthesized Web Audio ambient tactile feedback",
+      "Collection namespaces backed by Firebase",
+    ],
+  },
+  {
+    id: "maba3rafsh",
+    name: "MABA3RAFSH Party Game",
+    category: "Design & Visuals",
+    stack: ["React 19", "TypeScript", "Vite", "Tailwind CSS v4", "Cloudflare D1", "QRCode"],
+    description:
+      "Multiplayer Egyptian-Arabic 2D mobile party game PWA on Cloudflare Pages with QR room joining.",
+    scope:
+      "Touch-first smartphone party game featuring a chaos wheel, group mini-games, bluff rounds, and instant QR lobby joins without app downloads.",
+    capabilities: [
+      "Instant QR code lobby generation and phone join flow",
+      "Interactive chaos wheel and synchronized round timers",
+      "Bilingual Arabic and English mobile-first game UI",
+      "Edge room state persisted via Cloudflare D1",
+    ],
+    externalUrl: "https://maba3rafsh.pages.dev",
+  },
+  {
+    id: "synccity",
+    name: "SyncCity Multiplayer Game Kit",
+    category: "Design & Visuals",
+    stack: ["TypeScript", "React", "Vite", "Capacitor", "Swift", "Node.js"],
+    description:
+      "3D synthwave multiplayer city monorepo with shared server invariants, web shell, and iOS Game Center kit.",
+    scope:
+      "Full multiplayer city architecture workspace containing protocol specs, server invariant test harnesses, Web shell, and Swift Game Center native bridges.",
+    capabilities: [
+      "Shared multiplayer vehicle and character state protocol",
+      "Monorepo server, web shell, and shared packages workspaces",
+      "Swift iOS Game Center and Capacitor native templates",
+      "Verified server invariant test harness",
+    ],
+  },
+  {
+    id: "coptic-pascha",
+    name: "Coptic Pascha Guide",
+    category: "Design & Visuals",
+    stack: ["React 19", "TypeScript", "Vite 6", "Tailwind CSS v4", "bible-api.com"],
+    description:
+      "Trilingual digital Holy Week liturgical reader displaying English, Coptic, and Arabic side by side.",
+    scope:
+      "Liturgical study and sanctuary companion displaying aligned parallel columns in English, Unicode Coptic, and diacritic Arabic across all hours of Holy Week.",
+    capabilities: [
+      "Synchronized English, Coptic, and Arabic Amiri text layout",
+      "Deacon Mode liturgical cues and day/night hour switcher",
+      "Accessibility font scaler (`SM` through `XL`)",
+      "Integrated live Bible verse lookup and Pascha prayers",
+    ],
+  },
+  {
+    id: "mi5a-portfolio",
+    name: "Mitry Visuals Creative Portfolio (mi5a.com)",
+    category: "Design & Visuals",
+    stack: ["React 19", "Vite 6", "Formspree", "JSON CMS", "GitHub Pages"],
+    description:
+      "Founder filmmaking, VFX, photography, and full-stack software portfolio powered by runtime JSON catalogs.",
+    scope:
+      "Multidisciplinary creative and technical hub showcasing international Society of PLAY VFX reels, photography, architectural work, and software services with inline reel playback.",
+    capabilities: [
+      "Runtime JSON content and compiled project catalog loader",
+      "Inline Instagram Reel modal player preserving session flow",
+      "Service scope pricing modals and Formspree lead intake",
+      "Bilingual and multi-discipline credentials presentation",
+    ],
+    externalUrl: "https://mi5a.com",
   },
 ];
 
 const categories = [
   "All",
   "SaaS & CRMs",
-  "IoT & Hardware",
-  "Systems & Utilities",
   "Aviation & EdTech",
+  "AI & Systems",
+  "IoT & Hardware",
   "Design & Visuals",
 ] as const;
 
@@ -411,7 +556,7 @@ export default function Portfolio() {
         <div className="section-head section-head--compact">
           <h2>Shipped systems registry</h2>
           <p className="lead text-ink-2">
-            Twenty-three completed SaaS products, IoT bridges, flight simulators, and visual platforms.
+            Thirty shipped SaaS platforms, aviation dispatch tools, local AI labs, and visual products.
           </p>
         </div>
 
@@ -424,7 +569,7 @@ export default function Portfolio() {
               id="portfolio-search"
               name="portfolio-search"
               type="search"
-              placeholder="Filter by technology or keyword (React, MQTT, C++, WebRTC)..."
+              placeholder="Filter by technology or keyword (React, Cloudflare, Python, MCP, C++)..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="field"
