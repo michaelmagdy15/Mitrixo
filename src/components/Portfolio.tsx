@@ -236,6 +236,23 @@ const projectsData: Project[] = [
     externalUrl: "https://atplvector.com",
   },
   {
+    id: "skyweave",
+    name: "SkyWeave Real-Weather & Optics Engine",
+    category: "Aviation & EdTech",
+    stack: [".NET 8", "C#", "WPF", "SimConnect", "AtmosphereMod 0.8.0", "Leaflet", "Cloudflare Pages"],
+    description:
+      "Free MIT open-source real-weather injection, 6-DOF airframe physics, and optical shader studio for MSFS 2024.",
+    scope:
+      "Out-of-process SimConnect weather platform with 3 operation modes (Direct, Live Preset, Atmosphere Only), 4-model NWP fusion, Tablet Web EFB, and Collins WXR-2100 tilt radar.",
+    capabilities: [
+      "4-station IDW METAR blending with HRRR, ICON-EU, GFS, and ECMWF upper air",
+      "Burnham-Hallock wake vortices, solar-angle thermals, and GA/Airliner 6-DOF presets",
+      "AtmosphereMod 0.8.0 DXIL optical shaders with 16 seasonal solar slots and night dimming",
+      "Keyless NASA GIBS, GOES, and EUMETSAT satellite overlay plus NOAA NHC cyclone tracking",
+    ],
+    externalUrl: "https://skyweave.mitrixo.com",
+  },
+  {
     id: "mfc-dispatch",
     name: "MFC Dispatch (Misr Flying College)",
     category: "Aviation & EdTech",
@@ -445,7 +462,7 @@ const projectsData: Project[] = [
       "Synthesized Web Audio ambient tactile feedback",
       "Collection namespaces backed by Firebase",
     ],
-    externalUrl: "https://www.gamen.world",
+    externalUrl: "https://gamen.world",
   },
   {
     id: "maba3rafsh",

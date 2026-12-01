@@ -2,7 +2,7 @@
 
 > **Company:** MITRIXO Enterprise Software House & SaaS Product Studio (incorporating Mitry Visuals)  
 > **Founder & Lead Engineer:** Michael Magdy Mitry (New Cairo, Egypt · [mi5a.com](https://mi5a.com))  
-> **Catalog Count:** 30 Audited Flagship Systems (backed by 67+ total software, aviation, IoT, and VFX projects across 9+ years and 27+ global clients)  
+> **Catalog Count:** 31 Audited Flagship Systems (backed by 68+ total software, aviation, IoT, and VFX projects across 9+ years and 27+ global clients)  
 > **Contact:** `hello@mitrixo.com` · [mitrixo.com](https://mitrixo.com) · [LinkedIn](https://linkedin.com/in/michaelmagdymitry) · [Instagram](https://instagram.com/mitry.visuals)
 
 ---
@@ -36,6 +36,7 @@
 | **INZAN Athletics Official Website** | [inzanathletics.com](https://inzanathletics.com) | Cloudflare Pages (`inzan-landing`), HTML/CSS/JS | `michaelmagdy15/inzan-athletics` | Live (`200 OK`) |
 | **MITRIXO Gym CRM (Strike Boxing & INZAN)** | [inzanathletics.mitrixo.com](https://inzanathletics.mitrixo.com) / [admin.inzanathletics.com](https://admin.inzanathletics.com) | Cloudflare Pages (`inzan-crm`) + Firebase Firestore/Express | `michaelmagdy15/MITRIXOCRMGYM`, `michaelmagdy15/strike-boxing-crm2` · `C:\Users\Mi5a\MitrixoGYMCRMPlatform` | Live |
 | **ATPL Vector** | [atplvector.com](https://atplvector.com) | Cloudflare Pages (`atplvector`), React 19, Vite, Clerk, Firebase, Gemini 2.5 Flash | `michaelmagdy15/atplvector` · `C:\Users\Mi5a\Desktop\Hermes Agent\atplvector` | Live (`200 OK`) |
+| **SkyWeave** | [skyweave.mitrixo.com](https://skyweave.mitrixo.com) | Cloudflare Pages (`skyweave-site`), .NET 8, SimConnect, AtmosphereMod 0.8.0 | `michaelmagdy15/FreeWeatherEnhancement` · `C:\Users\Mi5a\FreeWeatherEnhancement` | Live (`200 OK`) |
 | **MFC Dispatch (Flight Ops)** | [mfc-flight-ops.pages.dev](https://mfc-flight-ops.pages.dev) | Cloudflare Pages + D1 + Electron desktop build | `michaelmagdy15/mfc-flight-ops` · `C:\Users\Mi5a\MFC\mfc-scheduler` | Live (`200 OK`) |
 | **ARCHIZA Studio Website** | [archiza.co](https://archiza.co) / [archiza-preview.pages.dev](https://archiza-preview.pages.dev) | Cloudflare Pages (`archiza-preview`) | `archiza-preview` on Cloudflare Pages | Live (`200 OK`) |
 | **VBT Sports Team & Church Portal** | [vbt.mitrixo.com](https://vbt.mitrixo.com) | Cloudflare Pages (`vbt-camp`), React, Vite, Capacitor FCM | `michaelmagdy15/VBTCAMP2026` · `C:\Users\Mi5a\Desktop\Hermes Agent\VBTCAMP2026` | Live (`200 OK`) |
@@ -44,12 +45,12 @@
 | **FAA Knowledge & C172R Quiz** | [c172r-quiz.pages.dev](https://c172r-quiz.pages.dev) | Cloudflare Pages (`c172r-quiz`), React, Firestore | `michaelmagdy15/FAA-TEST-GUIDE-QUESTION-BANK` | Live |
 | **Mitry Visuals Portfolio** | [mi5a.com](https://mi5a.com) | GitHub Pages, React 19, Vite 6, Formspree, JSON CMS | `michaelmagdy15/Mi5aWebsite2027` · `C:\Users\Mi5a\Desktop\Hermes Agent\Mi5aWebsite2027` | Live (`200 OK`) |
 | **MITRIXO Workouts** | [workout.mitrixo.com](https://workout.mitrixo.com) | Cloudflare Pages (`mitrixo-workouts`), Pages Functions, Cloudflare D1, MCP, Clerk Auth | `michaelmagdy15/MitrixoWorkouts` · `C:\Users\Mi5a\Desktop\Hermes Agent\MitrixoWorkouts` | Live (`200 OK` on Cloudflare Pages) |
-| **GAMÉN World** | [www.gamen.world](https://www.gamen.world) *(apex [gamen.world](https://gamen.world) in NS propagation)* | Cloudflare Pages (`gamen-world`), Free DNS, React 19, Three.js, React Three Fiber, Firebase | `michaelmagdy15/GamenEG-Brand` · `C:\Users\Mi5a\GamenEG-Brand` | Live (`200 OK` on `www.gamen.world` & `gamen-world.pages.dev`) |
+| **GAMÉN World** | [gamen.world](https://gamen.world) | Cloudflare Pages (`gamen-world`), Free DNS, React 19, Three.js, React Three Fiber, Firebase | `michaelmagdy15/GamenEG-Brand` · `C:\Users\Mi5a\GamenEG-Brand` | Live (`200 OK` on apex & `www`) |
 | **AI Mission Control** | LAN (`192.168.100.26` / `192.168.137.214`) + Cloud Run (`mission-control-api`) | RTX 4080 Desktop + RTX 3070 Laptop, Ollama CUDA, LiteLLM, FastAPI, Open WebUI, ComfyUI, n8n, Telegram | `C:\Users\Mi5a\Desktop\AI-Home-Lab` & `C:\Users\Mi5a\Documents\Downloads\Home Ai Lab` | Active (LAN + Cloud) |
 
 ---
 
-## 3. Complete Audited Project Portfolio (30 Flagship Systems)
+## 3. Complete Audited Project Portfolio (31 Flagship Systems)
 
 ### A. SaaS & CRMs (12 Systems)
 
@@ -194,7 +195,7 @@
 
 ---
 
-### B. Aviation & EdTech (4 Systems)
+### B. Aviation & EdTech (5 Systems)
 
 #### 13. ATPL Vector
 - **URL:** [https://atplvector.com](https://atplvector.com)
@@ -208,7 +209,19 @@
   - Official EASA learning objective mastery tracker, XP streaks, and exam planner
   - Custom `aviation-mcp` Model Context Protocol regulation search server
 
-#### 14. MFC Dispatch (Misr Flying College Flight Operations)
+#### 14. SkyWeave Real-Weather & Optics Engine
+- **URL:** [https://skyweave.mitrixo.com](https://skyweave.mitrixo.com)
+- **Repo:** `michaelmagdy15/FreeWeatherEnhancement` (`C:\Users\Mi5a\FreeWeatherEnhancement`)
+- **Category:** Aviation & EdTech
+- **Summary:** Free MIT open-source real-weather injection, 6-DOF airframe physics, and AtmosphereMod 0.8.0 optical shader studio for Microsoft Flight Simulator 2024 with 3 operation modes (`SkyWeave Direct`, `Live Preset`, `Atmosphere Only`), Tablet Web EFB, and Collins WXR-2100 tilt radar.
+- **Stack:** `.NET 8`, `C#`, `WPF`, `SimConnect`, `AtmosphereMod 0.8.0`, `Cloudflare Pages`
+- **Capabilities:**
+  - 4-station IDW METAR blending with HRRR, ICON-EU, GFS, and ECMWF upper air
+  - Burnham-Hallock wake vortices, solar-angle thermals, and GA/Airliner 6-DOF presets
+  - AtmosphereMod 0.8.0 DXIL shaders with 16 seasonal solar slots and night cloud dimming
+  - Keyless NASA GIBS/GOES/EUMETSAT satellite overlay + NOAA NHC tropical cyclone feed
+
+#### 15. MFC Dispatch (Misr Flying College Flight Operations)
 - **URL:** [https://mfc-flight-ops.pages.dev](https://mfc-flight-ops.pages.dev)
 - **Repo:** `michaelmagdy15/mfc-flight-ops` (`C:\Users\Mi5a\MFC\mfc-scheduler`)
 - **Category:** Aviation & EdTech

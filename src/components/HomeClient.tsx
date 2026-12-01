@@ -183,14 +183,14 @@ export default function HomeClient() {
                   Start a project
                 </a>
                 <a href="#portfolio" className="btn btn--quiet">
-                  Browse 30 systems
+                  Browse 31 systems
                 </a>
               </div>
             </div>
 
             <div className="panels ledger-hero" aria-label="MITRIXO studio overview">
               <div className="panel-cell panel-cell--recessed ledger-hero__top">
-                <span className="reading">30</span>
+                <span className="reading">31</span>
                 <p className="text-sm text-muted">Shipped client and studio systems in the active registry</p>
               </div>
 
